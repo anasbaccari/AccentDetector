@@ -151,6 +151,8 @@ def extract_audio_features(_audio_file):
     try:
         import warnings
 
+import utils.transport
+import utils.session
         warnings.filterwarnings("ignore")
 
         with tempfile.NamedTemporaryFile(delete=False, suffix=".wav") as tmp_file:
